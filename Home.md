@@ -1,1 +1,1 @@
-Wiki do Aplicativo do Gun Fight
+Wiki Aplicativo do Gun Fight

@@ -38,10 +38,18 @@
 > **Video utilizado**<br>
 > https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/ea6e6548-f830-46f2-b83a-3dff35c1557e
 
+## Empresas
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A 3° pagina vai ter o titulo "Gun Fight" e um outro titulo após chamado de "Taito" que e o nome da empresa responsável. Embaixo do nome da empresa terá uma breve descrição dela, explicando o seu ramo tecnológico no mercado de jogos, jogos que ela produziu e um resumo de sua historia. Após a descrição tem se uma imagem de uma filial dela localizado no Brasil e em seguida um bloco de texto mostrando a influencia de Gun Fight no mundo dos jogos e os prêmios recebidos. Por ultimo se tem os dois mesmos botões de navegação, sendo o da direita responsável por levar ao **Menu** e o da esquerda levando para o **Design**. No fundo tem o cenário do game que nem nas outras paginas.
+> **1° Bloco de Texto**<br>
+> **Taito Corporation** e uma companhia de games japoneses especializada em vídeo games, brinquedos, gabinetes de arcades e centro de games baseados em Shinjuku e Tokyo. A empresa foi fundado por Michael Korgan em 1953 como a _Taito Trading Company_, importando vodkas, maquinas de venda e jukeboxes no Japão, somente começando a produzir jogos em 1973. Em 2005, a Taito foi comprada pela _Square Enix_.<br>
+> A Taito foi uma importante desenvolvedora de jogos, produzindo arcades que viraram hits como: _Speed Race(1974);Western Gun(1975);Space Invaders(1978);Bubble Bobble(1986) e Arkanoid(1986)_. Junto com outras empresas famosas como Sega, Capcon, Konami e Namco, elas foram empresas de games japonesas extremamente proeminentes e as primeiras a exportarem jogos para outros países. Todos os seus jogos foram reconhecidos, mas, o que mais mudou toda a historia de games e o fez crescer do mundo foi _Space Invaders_ que tem seus aliens como um símbolo icônico da indústria de videogames.<br>
+> Em 1944 o Ucraniano chamado de Michael Kogan fundou **Taitung** em Shanghai, um refugio da união soviética.**Taitung**, que é traduzido para **Taito** em japonês, negociava em revestimento de pisos, perucas de cabelo natural e cerdas de porco. No inicio entre 1950 e 1960 Kogan passava por maus bocados financeiros por conta da tomada do comunismo na China, criando uma empresa de roupas chamada de Taito Yoko que tava mal financeiramente pela falta de funcionário e constante perda de produtos. Em 1953 a Taito Yoko acabou e foi substituída pela **Taito Trading Company**, começando como um destilador de Vodka(primeira companhia de Vodka no Japão), importadora de maquinas de venda de amendoim e maquinas de perfume. No ano de 1955 ela parou com a Vodka e focou nas maquinas de venda, adicionando as Jukebox em sua lista de produtos. Começando a produzir games mecânicos em 1967, sendo o primeiro deles um jogo de esportes chamado _Crown Soccer Special(1967)_. Seu nome foi trocado de Taito Trading Company para **Taito Corporation** nos anos de 1970 e 1980 e o seu primeiro arcade foi lançado, que era um arcade de Ping Pong criado no ano de 1973.
 
+> **2° Bloco de Texto**<br> 
+> No Japão Western Gun ficou no topo dos arcades de 1976 e nos Estados unidos vendeu mais de 500 gabinetes de arcade até o fim de 1975, fazendo o ficar no topo de vendas de gabinetes desse ano, eventualmente as vendas chegaram em 8,600 gabinetes. Adicionalmente, ele entrou no topo de várias listas feitas de “Melhores arcades do mês/ano”, feito de formas oficiais como a “Replay”, primeira Play meter feita e pela “The Guardian”.  Nos primeiros anos ele foi lançado com uma adaptação para o console  “Bally  Astrocade” (Adaptado no ano de 1978) que inclua uma versão colorida do jogo e mais para a frente ele foi lançado numa compilação de arcades clássicos feito pela “Epyx” (Sendo lançado junto com outros jogos no ano de 1983). Em 2002 ele foi incluído no Hall da Fama, como o primeiro jogo a demonstrar um humano lutando contra o outro, que seria tema  a ser repetir em múltiplos games anos depois.
 
+***
 
-
-
+> **❗ Os códigos (Programação e linguagem) e Widgets utilizados estão em suas respectivas wikis, essa wiki e somente o detalhamento do design do aplicativo.**
 
 

@@ -5,9 +5,7 @@
 * Image class: Utilizado para todas imagens do aplicativo
 * Column class: Utilizado para deixar todos os elementos em formato de coluna.
 * Theme class: Utilizado para Estilizar o aplicativo e os textos
-* Scrollable class: Feito para permitir rolar pelo conteúdo de uma pagina de forma vertical
 * Stack Class: Feito para fazer a caixa de texto ficar por baixo do texto
 * Container: Feito para fazer a caixa de texto
 ## Design
 * VideoElement class: Usado para colocar o vídeo da game play.
-* Slide Transition class: Feito para criar uma animação de troca de imagens no conjunto de imagens do arcade(Utilizando o botão ao seu lado)

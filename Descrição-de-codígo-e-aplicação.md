@@ -4,7 +4,7 @@
 ***
 
 # Text Class
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esse Widget mostra um texto do tipo string de uma fonte só, que pode ser dividido em varias linhas dentro do aplicativo ou so estourar as bordas dependendo da configuração dos códigos. Ele aceita diversos parâmetros, e pode ser construido e usado de diferentes formas, mas dentro de nosso aplicativo a construção será o seguinte:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esse Widget mostra um texto do tipo string de uma fonte só, que pode ser dividido em varias linhas dentro do aplicativo ou so estourar as bordas dependendo da configuração dos códigos. Ele aceita diversos parâmetros, e pode ser construido e usado de diferentes formas, mas dentro de nosso aplicativo a construção será o seguinte:<br>
 `Text (String data, {Key? key, TextStyle? style, TextAlign? textAlign, TextOverflow? overflow, int? maxLines, Color? selectionColor})?`<br>
 * Data ▶️ String: O texto que vai ser mostrado, entre aspas.
 * maxLines ▶️ int:Uma forma opcional de definir um número máximo de linhas para o texto abranger, quebrando-o se for necessario. Se ele passar do limite ele vai "estourar" de forma definida pelo **Overflow**.
@@ -47,4 +47,22 @@
 * foregroundColor → Color?:A cor padrão de ícones e textos junto com o botão.
 * focusColor → Color?:A cor utilizada para preencher o botão quando ele tem um foco de entrada.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aqui o botão também será usada de forma simples, sendo usado somente para a navegação entre as paginas do aplicativo (Menu, Design e Emppresa). Sempre haverá dois deles em cada tela, com uma tag hero diferente cada um e sempre mudando o local onde ele vai enviar o usuário dependendo da pagina que ele estiver, sendo esse o gatilho quando ele for pressionado. Sua cor de fundo será preto e a borda amarela, com o formato retangular. Quando ele for pressionado ou estiver sendo pressionado ira ser preenchido com a cor laranja.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aqui o botão também será usada de forma simples, sendo usado somente para a navegação entre as paginas do aplicativo (Menu, Design e Empresa). Sempre haverá dois deles em cada tela, com uma tag hero diferente cada um e sempre mudando o local onde ele vai enviar o usuário dependendo da pagina que ele estiver, sendo esse o gatilho quando ele for pressionado. Sua cor de fundo será preto e a borda amarela, com o formato retangular. Quando ele for pressionado ou estiver sendo pressionado ira ser preenchido com a cor laranja. Além disso ele será usado para trocar as imagens na pagina de desing, onde se tem um conjunto de imagens do arcade para serem mostradas.
+
+# Image class
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Assim como seu nome diz, ele é um Widget que mostra uma imagem. Dependendo da forma que você quiser colocar uma imagem, ou seja, de onde você vai tirar a fonte dessa imagem, diferentes construtores podem ser usados. Aqui as imagens virão do **image.file** que são obtido de imagens já baixadas no computador. Os suportes de arquivos desse tipo suportados são:JPEG, PNG, GIF, Animated GIF, WebP, Animated WebP, BMP, e WBMP. Ele é construido da seguinte forma:<br>
+`Image.file(File file, {Key? key, double scale = 1.0, ImageFrameBuilder?  semanticLabel, bool excludeFromSemantics = false, double? width, double? height, Color? color, <double(https://api.flutter.dev/flutter/dart-core/double-class.html)>? opacity, BlendMode? colorBlendMode, BoxFit? fit, AlignmentGeometry alignment = Alignment.center, ImageRepeat repeat = ImageRepeat.noRepeat, Rect? centerSlice, bool matchTextDirection = false, bool(gaplessPlayback = false, bool isAntiAlias = false, FilterQuality filterQuality = FilterQuality.low, int? cacheWidth, int? cacheHeight})`<br>
+* alignment → AlignmentGeometry: Alinhar a imagem conforme suas bordas.
+* color → Color?: Se não nulo, essa cor se mixará com cada pixel da imagem.
+* colorBlendMode → BlendMode?:Usado para combinar a cor com a imagem.
+* excludeFromSemantics → bool:Se deve excluir essa imagem da semântica.
+* frameBuilder → ImageFrameBuilder)?: Um construtor para criar o widget que representa a imagem.
+* height → double?: Se não nulo, requer que essa imagem tenha essa altura especifica em pixels.
+* image → ImageProvider<Object>: A imagem a ser mostrada.
+* semanticLabel → String?:Uma descrição em texto da imagem.
+* width → double?: Se não nulo, requer que essa imagem tenha essa largura especifica em pixels.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Assim como os outros dois, esse também e utilizado de forma simples, onde utilizamos imagens baixadas em nossos computadores e colocamos no aplicativo alinhado no centro e com uma pequena descrição em cada imagem.
+
+
+# Column class

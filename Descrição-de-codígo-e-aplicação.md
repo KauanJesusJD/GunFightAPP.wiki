@@ -64,5 +64,20 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Assim como os outros dois, esse também e utilizado de forma simples, onde utilizamos imagens baixadas em nossos computadores e colocamos no aplicativo alinhado no centro e com uma pequena descrição em cada imagem.
 
-
 # Column class
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um widget que disponhe seus "Children" de uma maneira vertical. Esse widget não habilita a função de scrollar mesmo que os elementos passem a tela, sendo considerado um erro se isso acontecer. A sua construção pode ser feita da seguinte forma:<br>
+`Column({Key? key, MainAxisAlignment mainAxisAlignment = MainAxisAlignment.start, MainAxisSize mainAxisSize = MainAxisSize.max, CrossAxisAlignment crossAxisAlignment = CrossAxisAlignment.center, TextDirection? textDirection, VerticalDirection verticalDirection = VerticalDirection.down, TextBaseline? textBaseline, List<Widget> children = const <Widget>[]})`<br>
+* children → List<Widget>:Os widgets embaixo desse widget na "arvore"
+* clipBehavior → Clip: O conteúdo vai ser clipado ou não dependendo dessa opção.
+* crossAxisAlignment → CrossAxisAlignment:Como os elementos devem ser colocados junto com seu eixo.
+* direction → Axis:A direção a usar como principal eixo.
+* mainAxisSize → MainAxisSize:Quanto de espaço deve ser ocupado no eixo principal.
+* textBaseline → TextBaseline?:Se os itens estão de acordo com sua linha de base, qual linha de base usar.
+* textDirection → TextDirection?:Determina a ordem a deixar os elementos horizontalmente e como um "inicio" e "fim" nessa direção.
+* verticalDirection → VerticalDirection: Mesma explicação do item acima porem na vertical.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Usado no aplicativo para deixar todos os elementos no meio da tela.
+
+# Theme class
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aplica um tema para os widgets descendentes, descrevendo suas cores e tipografia da aplicação.Eles obtém o tema atual do objeto **ThemeData** usando do **Theme.of**. Ele e montado da seguinte forma:<br>
+``

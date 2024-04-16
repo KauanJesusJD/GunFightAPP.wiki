@@ -80,4 +80,50 @@
 
 # Theme class
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aplica um tema para os widgets descendentes, descrevendo suas cores e tipografia da aplicação.Eles obtém o tema atual do objeto **ThemeData** usando do **Theme.of**. Ele e montado da seguinte forma:<br>
-``
+`Theme({Key? key, required ThemeData data, required Widgetchild})`<br>
+* child → Widget:O widget  abaixo desse widget na "arvore"
+* data → ThemeData: Especifica a cor e a tipografia usado nos widgets descendentes.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Usado para padronizar a cor e a fonte dos textos. Deixando a cor nos padrões amarelo e preto e a fonte como algo de videogame antigo.
+
+# Stack class
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um widget que posiciona seus elementos dentro dos cantos de sua caixa. Sendo útil para conseguir posicionar de melhor elementos dentro de outros elementos dentro dele mesmo. Cada elemento desse Widget está sempre posicionado ou não posicionado, e eles seguem uma ordem de algoritmo. Ele é montado da seguinte forma:<br>
+`Stack({Key? key, AlignmentGeometry alignment = AlignmentDirectional.topStart, TextDirection? textDirection, StackFit fit = StackFit.loose, Clip clipBehavior = Clip.hardEdge, List<Widget> children = const <Widget>[]})`<br>
+* alignment → AlignmentGeometry:Como deve ser alinhado os elementos não posicionados e os elementos parcialmente posicionados na caixa.
+* children → List<Widget>:O widget  abaixo desse widget na "arvore".
+* clipBehavior → Clip: O conteúdo vai ser clipado ou não dependendo dessa opção.
+* fit → StackFit: Como definir o tamanho de elementos não posicionados na caixa.
+* textDirection → TextDirection?:A direção que o texto vai seguir no alinhamento.<br>
+**Exemplo de uso**<br>
+`Stack(
+  children: <Widget>[
+    Container(
+      width: 100,
+      height: 100,
+      color: Colors.red,
+    ),
+    Container(
+      width: 90,
+      height: 90,
+      color: Colors.green,
+    ),
+    Container(
+      width: 80,
+      height: 80,
+      color: Colors.blue,
+    ),
+  ],
+)`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Usado nas caixas de texto do aplicativo em relação ao plano de fundo. Posicionando o plano de fundo atrás, a caixa de texto e as imagens na frente e o texto mais na frente ainda.
+
+# Container class
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um widget comum que combina pintura, posicionamento e dimensionamento de widgets. Um container encobre o elemento com **padding** e adiciona restrições a mais nele e dai o container e envolto em mais espaço vazio que e descrito como a **margem**. Container sem um elemento dentro dele tentam cobrir a maior quantidade espaço possível. Em tese um container cria uma cobertura envolta de algum elemento da tela ou não, podendo ser usado principalmente para criar retângulos e quadrados. Ele é montado da seguinte forma:
+`Container({Key? key, AlignmentGeometry? alignment, EdgeInsetsGeometry? padding, Color? color, Decoration? decoration, Decoration? foregroundDecoration, double? width, double? height, BoxConstraints? constraints, EdgeInsetsGeometry? margin, Matrix4? transform, AlignmentGeometry? transformAlignment, Widget? child, Clip( clipBehavior = Clip.none})`<br>
+* alignment → AlignmentGeometry?:Alinha o elemento dentro do container.
+* child → Widget?:O **child** (elemento) contido no Container.
+* color → Color?: A cor a ser pintada atrás do elemento.
+* constraints → BoxConstraints?:Restrições a mais a ser adicionadas no elemento contido.
+* decoration → Decoration?:A decoração atrás do elemento contido.
+* foregroundDecoratio → Decoration?:A decoração na frente do elemento contido.
+* margin → EdgeInsetsGeometry?:O espaço vazio que cobre o elemento e a decoração.
+* padding → EdgeInsetsGeometry?:

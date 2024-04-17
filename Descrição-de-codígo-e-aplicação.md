@@ -7,7 +7,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esse Widget mostra um texto do tipo string de uma fonte só, que pode ser dividido em varias linhas dentro do aplicativo ou so estourar as bordas dependendo da configuração dos códigos. Ele aceita diversos parâmetros, e pode ser construido e usado de diferentes formas, mas dentro de nosso aplicativo a construção será o seguinte:<br>
 `Text (String data, {Key? key, TextStyle? style, TextAlign? textAlign, TextOverflow? overflow, int? maxLines, Color? selectionColor})?`<br>
 * Data ▶️ String: O texto que vai ser mostrado, entre aspas.
-* maxLines ▶️ int:Uma forma opcional de definir um número máximo de linhas para o texto abranger, quebrando-o se for necessario. Se ele passar do limite ele vai "estourar" de forma definida pelo **Overflow**.
+* maxLines ▶️ int:Uma forma opcional de definir um número máximo de linhas para o texto abranger, quebrando-o se for necessário. Se ele passar do limite ele vai "estourar" de forma definida pelo **Overflow**.
 * Overflow ▶️ TextOverflow: Forma que o texto vai estourar.
 * selectionColor ▶️ color: Cor quando seleciona um texto.
 * style ▶️ TextStyle: O estilo de fonte utilizado, se estiver nulo vai utilizar a padrão mais próxima.
@@ -126,4 +126,17 @@
 * decoration → Decoration?:A decoração atrás do elemento contido.
 * foregroundDecoratio → Decoration?:A decoração na frente do elemento contido.
 * margin → EdgeInsetsGeometry?:O espaço vazio que cobre o elemento e a decoração.
-* padding → EdgeInsetsGeometry?:
+* padding → EdgeInsetsGeometry?:Um espaço vazio dentro da **decoração**. Se tiver algum elemento dentro, ele vai ficar dentro dessa "margem".
+* transform → Matrix4?:A transformação para aplicar na matriz antes de "pintá-la" no container.
+* transformAlignment → AlignmentGeometry?:O alinhamento da origem, relativa para o tamanho do container, se o transform estiver especificado.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Apesar de sua complexidade, aqui ele será usado somente para servir como um retângulo para ficar por de trás do texto, simulando uma caixa de dialogo dos videogames antigos.
+
+# VideoElement class
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um Widget para conseguir inserir um vídeo no aplicativo. Este Widget e bem mais detalhado do que os outros acima, e é difícil estabelecer os parâmetros que nem acima, então será demonstrado somente sua implementação no código.<br>
+`factory VideoElement() => JS<VideoElement>(
+    'returns:VideoElement;creates:VideoElement;new:true',
+    '#.createElement(#)',
+    document,
+    "video");`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Utilizado para demonstrar o vídeo do Gun Fight na pagina de Design.

@@ -60,6 +60,9 @@
 ![Screenshot_20240604-233750](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/2bb83610-3ddf-45df-b28e-9784411fc046)
 ![Screenshot_20240604-233744](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/0e1a4320-b289-453f-ac1e-5c11476b3573)
 ![Screenshot_20240604-233727](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/0c582445-faff-4ab5-b1ce-28d062dd76cf)
+![Screenshot_20240604-233744](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/0d2562d1-77dd-4209-a42b-ed026bd8a12c)
+![Screenshot_20240604-233659](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/f0327568-afe9-4732-a941-8d3660072924)
+
 
 # Image class
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Assim como seu nome diz, ele é um Widget que mostra uma imagem. Dependendo da forma que você quiser colocar uma imagem, ou seja, de onde você vai tirar a fonte dessa imagem, diferentes construtores podem ser usados. Aqui as imagens virão do **image.file** que são obtido de imagens já baixadas no computador. Os suportes de arquivos desse tipo suportados são:JPEG, PNG, GIF, Animated GIF, WebP, Animated WebP, BMP, e WBMP. Ele é construido da seguinte forma:<br>

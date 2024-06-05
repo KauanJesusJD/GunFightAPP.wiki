@@ -33,6 +33,8 @@
   softWrap: false,
   'Hello $_name, how are you?')`
 
+## Código no aplicativo
+
 # FloatingActionButton class 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um material para um botão flutuante que executa alguma ação atrelado a seu código de algum jeito. Se mais de um botão for usado dentro de uma **rota**, tem que fazer cada um ter uma única heroTag, se não uma exceção vai ser ativada. O FloatingActionButton normalmente fica dentro de um Scaffold. Exemplo de construção dele abaixo:<br>
 `FloatingActionButton({Key? key, Widget? child, String? tooltip, Color? foregroundColor, Color? backgroundColor, Color? focusColor, Color? hoverColor, Color? splashColor, Object? heroTag = const _DefaultHeroTag(),VoidCallback? onPressed, MouseCursor? mouseCursor, bool mini = false, ShapeBorder? shape})`<br>
@@ -49,6 +51,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aqui o botão também será usada de forma simples, sendo usado somente para a navegação entre as paginas do aplicativo (Menu, Design e Empresa). Sempre haverá dois deles em cada tela, com uma tag hero diferente cada um e sempre mudando o local onde ele vai enviar o usuário dependendo da pagina que ele estiver, sendo esse o gatilho quando ele for pressionado. Sua cor de fundo será preto e a borda amarela, com o formato retangular. Quando ele for pressionado ou estiver sendo pressionado ira ser preenchido com a cor laranja. Além disso ele será usado para trocar as imagens na pagina de desing, onde se tem um conjunto de imagens do arcade para serem mostradas.
 
+## Código no aplicativo
+
 # Image class
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Assim como seu nome diz, ele é um Widget que mostra uma imagem. Dependendo da forma que você quiser colocar uma imagem, ou seja, de onde você vai tirar a fonte dessa imagem, diferentes construtores podem ser usados. Aqui as imagens virão do **image.file** que são obtido de imagens já baixadas no computador. Os suportes de arquivos desse tipo suportados são:JPEG, PNG, GIF, Animated GIF, WebP, Animated WebP, BMP, e WBMP. Ele é construido da seguinte forma:<br>
 `Image.file(File file, {Key? key, double scale = 1.0, ImageFrameBuilder?  semanticLabel, bool excludeFromSemantics = false, double? width, double? height, Color? color, <double(https://api.flutter.dev/flutter/dart-core/double-class.html)>? opacity, BlendMode? colorBlendMode, BoxFit? fit, AlignmentGeometry alignment = Alignment.center, ImageRepeat repeat = ImageRepeat.noRepeat, Rect? centerSlice, bool matchTextDirection = false, bool(gaplessPlayback = false, bool isAntiAlias = false, FilterQuality filterQuality = FilterQuality.low, int? cacheWidth, int? cacheHeight})`<br>
@@ -64,6 +68,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Assim como os outros dois, esse também e utilizado de forma simples, onde utilizamos imagens baixadas em nossos computadores e colocamos no aplicativo alinhado no centro e com uma pequena descrição em cada imagem.
 
+## Código no aplicativo
+
 # Column class
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um widget que disponhe seus "Children" de uma maneira vertical. Esse widget não habilita a função de scrollar mesmo que os elementos passem a tela, sendo considerado um erro se isso acontecer. A sua construção pode ser feita da seguinte forma:<br>
 `Column({Key? key, MainAxisAlignment mainAxisAlignment = MainAxisAlignment.start, MainAxisSize mainAxisSize = MainAxisSize.max, CrossAxisAlignment crossAxisAlignment = CrossAxisAlignment.center, TextDirection? textDirection, VerticalDirection verticalDirection = VerticalDirection.down, TextBaseline? textBaseline, List<Widget> children = const <Widget>[]})`<br>
@@ -77,6 +83,8 @@
 * verticalDirection → VerticalDirection: Mesma explicação do item acima porem na vertical.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Usado no aplicativo para deixar todos os elementos no meio da tela.
+
+## Código no aplicativo
 
 # Theme class
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aplica um tema para os widgets descendentes, descrevendo suas cores e tipografia da aplicação.Eles obtém o tema atual do objeto **ThemeData** usando do **Theme.of**. Ele e montado da seguinte forma:<br>
@@ -131,6 +139,8 @@
 * transformAlignment → AlignmentGeometry?:O alinhamento da origem, relativa para o tamanho do container, se o transform estiver especificado.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Apesar de sua complexidade, aqui ele será usado somente para servir como um retângulo para ficar por de trás do texto, simulando uma caixa de dialogo dos videogames antigos.
+
+## Código no aplicativo
 
 # VideoElement class
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um Widget para conseguir inserir um vídeo no aplicativo. Este Widget e bem mais detalhado do que os outros acima, e é difícil estabelecer os parâmetros que nem acima, então será demonstrado somente sua implementação no código.<br>

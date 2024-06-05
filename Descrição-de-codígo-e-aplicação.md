@@ -34,11 +34,8 @@
   'Hello $_name, how are you?')`
 
 ## Código no aplicativo
-![Screenshot_20240604-233759](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/08f46a4f-5a20-453d-884b-4e44fa6d2319)
 ![Screenshot_20240604-233754](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/3b21b8db-afa0-4ec7-ac39-3a9b7121762a)
 ![Screenshot_20240604-233649](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/ed1b51ed-759a-4274-aa52-49888a67c353)
-![Screenshot_20240604-233643](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/bfdb28f3-9a84-4f15-9018-757ec004b260)
-
 
 # FloatingActionButton class 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um material para um botão flutuante que executa alguma ação atrelado a seu código de algum jeito. Se mais de um botão for usado dentro de uma **rota**, tem que fazer cada um ter uma única heroTag, se não uma exceção vai ser ativada. O FloatingActionButton normalmente fica dentro de um Scaffold. Exemplo de construção dele abaixo:<br>
@@ -79,8 +76,6 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Assim como os outros dois, esse também e utilizado de forma simples, onde utilizamos imagens baixadas em nossos computadores e colocamos no aplicativo alinhado no centro e com uma pequena descrição em cada imagem.
 
-## Código no aplicativo
-![Screenshot_20240604-233526](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/83f345ef-93e5-4015-ad74-59db9841e911)
 
 # Column class
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um widget que disponhe seus "Children" de uma maneira vertical. Esse widget não habilita a função de scrollar mesmo que os elementos passem a tela, sendo considerado um erro se isso acontecer. A sua construção pode ser feita da seguinte forma:<br>

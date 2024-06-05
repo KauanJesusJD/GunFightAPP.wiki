@@ -34,6 +34,11 @@
   'Hello $_name, how are you?')`
 
 ## Código no aplicativo
+![Screenshot_20240604-233759](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/08f46a4f-5a20-453d-884b-4e44fa6d2319)
+![Screenshot_20240604-233754](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/3b21b8db-afa0-4ec7-ac39-3a9b7121762a)
+![Screenshot_20240604-233649](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/ed1b51ed-759a-4274-aa52-49888a67c353)
+![Screenshot_20240604-233643](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/bfdb28f3-9a84-4f15-9018-757ec004b260)
+
 
 # FloatingActionButton class 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um material para um botão flutuante que executa alguma ação atrelado a seu código de algum jeito. Se mais de um botão for usado dentro de uma **rota**, tem que fazer cada um ter uma única heroTag, se não uma exceção vai ser ativada. O FloatingActionButton normalmente fica dentro de um Scaffold. Exemplo de construção dele abaixo:<br>
@@ -52,6 +57,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aqui o botão também será usada de forma simples, sendo usado somente para a navegação entre as paginas do aplicativo (Menu, Design e Empresa). Sempre haverá dois deles em cada tela, com uma tag hero diferente cada um e sempre mudando o local onde ele vai enviar o usuário dependendo da pagina que ele estiver, sendo esse o gatilho quando ele for pressionado. Sua cor de fundo será preto e a borda amarela, com o formato retangular. Quando ele for pressionado ou estiver sendo pressionado ira ser preenchido com a cor laranja. Além disso ele será usado para trocar as imagens na pagina de desing, onde se tem um conjunto de imagens do arcade para serem mostradas.
 
 ## Código no aplicativo
+![Screenshot_20240604-233750](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/2bb83610-3ddf-45df-b28e-9784411fc046)
+![Screenshot_20240604-233744](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/0e1a4320-b289-453f-ac1e-5c11476b3573)
+![Screenshot_20240604-233727](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/0c582445-faff-4ab5-b1ce-28d062dd76cf)
 
 # Image class
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Assim como seu nome diz, ele é um Widget que mostra uma imagem. Dependendo da forma que você quiser colocar uma imagem, ou seja, de onde você vai tirar a fonte dessa imagem, diferentes construtores podem ser usados. Aqui as imagens virão do **image.file** que são obtido de imagens já baixadas no computador. Os suportes de arquivos desse tipo suportados são:JPEG, PNG, GIF, Animated GIF, WebP, Animated WebP, BMP, e WBMP. Ele é construido da seguinte forma:<br>
@@ -69,6 +77,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Assim como os outros dois, esse também e utilizado de forma simples, onde utilizamos imagens baixadas em nossos computadores e colocamos no aplicativo alinhado no centro e com uma pequena descrição em cada imagem.
 
 ## Código no aplicativo
+![Screenshot_20240604-233526](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/83f345ef-93e5-4015-ad74-59db9841e911)
 
 # Column class
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um widget que disponhe seus "Children" de uma maneira vertical. Esse widget não habilita a função de scrollar mesmo que os elementos passem a tela, sendo considerado um erro se isso acontecer. A sua construção pode ser feita da seguinte forma:<br>
@@ -84,7 +93,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Usado no aplicativo para deixar todos os elementos no meio da tela.
 
-## Código no aplicativo
+
 
 # Theme class
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aplica um tema para os widgets descendentes, descrevendo suas cores e tipografia da aplicação.Eles obtém o tema atual do objeto **ThemeData** usando do **Theme.of**. Ele e montado da seguinte forma:<br>
@@ -140,7 +149,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Apesar de sua complexidade, aqui ele será usado somente para servir como um retângulo para ficar por de trás do texto, simulando uma caixa de dialogo dos videogames antigos.
 
-## Código no aplicativo
+
 
 # VideoElement class
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um Widget para conseguir inserir um vídeo no aplicativo. Este Widget e bem mais detalhado do que os outros acima, e é difícil estabelecer os parâmetros que nem acima, então será demonstrado somente sua implementação no código.<br>

@@ -54,11 +54,11 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aqui o botão também será usada de forma simples, sendo usado somente para a navegação entre as paginas do aplicativo (Menu, Design e Empresa). Sempre haverá dois deles em cada tela, com uma tag hero diferente cada um e sempre mudando o local onde ele vai enviar o usuário dependendo da pagina que ele estiver, sendo esse o gatilho quando ele for pressionado. Sua cor de fundo será preto e a borda amarela, com o formato retangular. Quando ele for pressionado ou estiver sendo pressionado ira ser preenchido com a cor laranja. Além disso ele será usado para trocar as imagens na pagina de desing, onde se tem um conjunto de imagens do arcade para serem mostradas.
 
 ## Código no aplicativo
-![Screenshot_20240604-233750](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/2bb83610-3ddf-45df-b28e-9784411fc046)
-![Screenshot_20240604-233744](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/0e1a4320-b289-453f-ac1e-5c11476b3573)
-![Screenshot_20240604-233727](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/0c582445-faff-4ab5-b1ce-28d062dd76cf)
-![Screenshot_20240604-233744](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/0d2562d1-77dd-4209-a42b-ed026bd8a12c)
-![Screenshot_20240604-233659](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/f0327568-afe9-4732-a941-8d3660072924)
+![image](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/d4aa2f0e-d294-4c58-a5f3-839c96c0951a)
+![image](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/d11c62bf-4798-4c4f-9a72-6a6eca59e805)
+![image](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/5e1ce6a5-f4c4-4842-beaf-808937ee96e3)
+
+
 
 
 # Image class
@@ -76,6 +76,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Assim como os outros dois, esse também e utilizado de forma simples, onde utilizamos imagens baixadas em nossos computadores e colocamos no aplicativo alinhado no centro e com uma pequena descrição em cada imagem.
 
+## Código no aplicativo
+![image](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/c68ed455-be26-4850-bbbf-ba5a86183bce)
 
 # Column class
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um widget que disponhe seus "Children" de uma maneira vertical. Esse widget não habilita a função de scrollar mesmo que os elementos passem a tela, sendo considerado um erro se isso acontecer. A sua construção pode ser feita da seguinte forma:<br>
@@ -100,6 +102,10 @@
 * data → ThemeData: Especifica a cor e a tipografia usado nos widgets descendentes.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Usado para padronizar a cor e a fonte dos textos. Deixando a cor nos padrões amarelo e preto e a fonte como algo de videogame antigo.
+
+## Código no aplicativo
+![image](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/20179d58-8615-493a-af63-224dfdeb628e)
+
 
 # Stack class
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um widget que posiciona seus elementos dentro dos cantos de sua caixa. Sendo útil para conseguir posicionar de melhor elementos dentro de outros elementos dentro dele mesmo. Cada elemento desse Widget está sempre posicionado ou não posicionado, e eles seguem uma ordem de algoritmo. Ele é montado da seguinte forma:<br>
@@ -146,6 +152,10 @@
 * transformAlignment → AlignmentGeometry?:O alinhamento da origem, relativa para o tamanho do container, se o transform estiver especificado.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Apesar de sua complexidade, aqui ele será usado somente para servir como um retângulo para ficar por de trás do texto, simulando uma caixa de dialogo dos videogames antigos.
+
+## Código no aplicativo
+![image](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/5fa5e4e2-938b-430b-bc7f-8a7eae47803d)
+![image](https://github.com/KauanJesusJD/GunFightAPP/assets/127852225/67bca370-7b69-4e17-ae88-a0b19dc65353)
 
 
 
